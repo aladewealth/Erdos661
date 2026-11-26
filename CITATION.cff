@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this research snapshot, please cite the repository and preserve the upstream Formal Conjectures attribution."
+title: "Erdős Problem 661 — little-o distinct distances"
+type: software
+abstract: >-
+  Research snapshot containing a kernel-checked conditional Lean reduction,
+  literature review, reproducibility notes, and audit materials for the open
+  planar cross-distance problem known as Erdős Problem 661.
+authors:
+  - family-names: Wealth
+    given-names: Alade Akpoesiri
+    affiliation: "GitHub: aladewealth"
+repository-code: "https://github.com/aladewealth/Erdos661"
+url: "https://github.com/aladewealth/Erdos661"
+version: "0.1.0"
+date-released: 2026-11-27
+keywords:
+  - Erdős Problem 661
+  - distinct distances
+  - cross distances
+  - Lean 4
+  - formal mathematics
+license: "NOASSERTION"

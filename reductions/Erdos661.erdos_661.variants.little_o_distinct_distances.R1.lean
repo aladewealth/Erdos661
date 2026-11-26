@@ -1,5 +1,14 @@
 import FormalConjectures.ErdosProblems.«661»
 
+/-!
+# Conditional reduction for Erdős Problem 661
+
+This file proves only `H1 → H2 → target` by little-o transitivity.
+Neither hypothesis is proved here, and the original Problem 661 theorem remains open.
+The current H2 is formally sufficient for the implication but directionally problematic
+relative to the known square-grid upper-bound scale.
+-/
+
 -- Reduction Erdos661.erdos_661.variants.little_o_distinct_distances.R1 of Erdős Problem 661 — little o distinct distances
 -- Credit: @aladewealth
 -- Each H becomes its own step once this file is accepted. Proving all of them closes the problem.
